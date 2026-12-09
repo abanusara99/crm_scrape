@@ -1,0 +1,10 @@
+python -m venv bella
+source bella/bin/activate              # Windows: bella\Scripts\activate
+pip install -r requirements.txt
+
+python scrape.py                       # 1. check the scraper prints locations
+python main.py                         # 2. build proposals
+python review.py                       # 3. approve or reject in the terminal
+python apply.py                        # 4. dry run: see what would change
+python apply.py --execute              # 5. write approved changes
+PYTHON debug_scrape.py
